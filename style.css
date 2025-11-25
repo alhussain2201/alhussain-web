@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family:"poppints",serif;
+}
+body{
+    background-color: #222831;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.5rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.navigation ul{
+display: flex;
+list-style-type: none;
+gap:2rem;
+}
+
+.navigation a{
+    text-decoration: none;
+    color: #eeeeee;
+}
+
+.navigation a:hover{
+    color: #00adb5;
+}
+
+hr{
+    opacity: 10%;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+.arrow{
+    position: absolute;
+    transform: translateX(-50rem) translateY(20rem);
+}
+.herosub{
+display: flex;
+flex-direction: column;
+gap: 0.20rem;
+}
+.name{
+    font-size: 5rem;
+    color: #eeeeee;
+}
+.title{
+    font-size: 4rem;
+    color: #00adb5;
+}
+.heroBtns{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.hireMe{
+    background-color: #00adb5;
+    color:#eeeeee ;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: 9px 4px 4px rgba(0,0,0,0.5);
+}
+.cv{
+    background-color: rgba(57,62,70,0.75);
+    color: #eeeeee;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0,5rem 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0,0,0,0.5);
+    display: -moz-box;
+    align-items: center;
+    gap: 0.10em;
+    backdrop-filter: blur(100px);
+} 
+
+.aboutMe{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 5rem auto;
+max-width: 1200px;
+gap: 10rem;
+}
+
+.textcontainer{
+    display: flex;
+    flex-direction: column;
+}
+
+.textTitle{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+
+.AboutMepar{
+    text-align: justify;
+    color: rgba(238,238,238,0.75);
+}
+
+.aboutNme{
+    color: #eeeeee;
+}
+
+.aboutTitle{
+    color: #00adb5;
+}
+.works{
+background-image: url("assets/svg/background.svg");
+padding: 10rem 10rem;
+margin: 5rem 0rem ;
+}
+
+.workcontainer{
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+align-items: left;
+margin: 5rem auto;
+max-width: 1200px;
+}
+
+.projectTitle{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 5px;
+    font-size: 2rem;
+}
+
+.works ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.works li{
+    border-radius: 16px;
+    background-color: rgba(57,62,70,0.57);
+    backdrop-filter: blur(4rem);
+    padding: 1rem 4rem;
+}
+.works li img{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.2s;
+}
+
+.works li :hover{
+    transform: scale(1.5);
+}
+
+.Contactcontainer{
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5rem;
+    gap: 20rem;
+}
+
+.contact h3, .contact a{
+    color: #eeeeee;
+    text-decoration: none;
+}
+
+.emailAndphon{
+    display: flex;
+   align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.socialMedia{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     gap: 3px;
+} 
+
+.emailAndphon a{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: rgba(57,62,70,0.5);
+    backdrop-filter: blur(4px);
+    padding: 1rem;
+}
+
+.socialMedia img{
+    width: 23px;
+    height: 24px;
+}
